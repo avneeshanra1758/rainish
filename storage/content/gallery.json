@@ -1,0 +1,74 @@
+[
+    {
+        "img": "project-sliding-doors-01.jpg",
+        "title": "Aluminium Sliding Doors",
+        "cat": "aluminium",
+        "label": "Aluminium"
+    },
+    {
+        "img": "project-lift-slide-01.jpg",
+        "title": "Aluminium Lift & Slide Doors",
+        "cat": "aluminium",
+        "label": "Aluminium"
+    },
+    {
+        "img": "project-fold-slide-01.jpg",
+        "title": "Aluminium Fold & Slide Doors",
+        "cat": "aluminium",
+        "label": "Aluminium"
+    },
+    {
+        "img": "project-villa-01.jpg",
+        "title": "Aluminium Windows — Villa",
+        "cat": "residential",
+        "label": "Residential"
+    },
+    {
+        "img": "project-upvc-windows-01.jpg",
+        "title": "uPVC Sliding Windows",
+        "cat": "upvc",
+        "label": "uPVC"
+    },
+    {
+        "img": "project-apartment-01.jpg",
+        "title": "Modern Apartment Windows",
+        "cat": "residential",
+        "label": "Residential"
+    },
+    {
+        "img": "project-glass-railing-01.jpg",
+        "title": "Aluminium Glass Railing",
+        "cat": "railing",
+        "label": "Glass Railing"
+    },
+    {
+        "img": "project-skylights-01.jpg",
+        "title": "Architectural Skylights",
+        "cat": "skylights",
+        "label": "Skylights"
+    },
+    {
+        "img": "project-commercial-01.jpg",
+        "title": "Commercial Building Glazing",
+        "cat": "commercial",
+        "label": "Commercial"
+    },
+    {
+        "img": "project-office-01.jpg",
+        "title": "Office Aluminium Openings",
+        "cat": "commercial",
+        "label": "Commercial"
+    },
+    {
+        "img": "project-hotel-01.jpg",
+        "title": "Hospitality Glass Openings",
+        "cat": "commercial",
+        "label": "Commercial"
+    },
+    {
+        "img": "project-architectural-01.jpg",
+        "title": "Modern Architectural Project",
+        "cat": "aluminium",
+        "label": "Aluminium"
+    }
+]

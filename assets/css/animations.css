@@ -1,0 +1,23 @@
+/* Animation helpers — content stays visible; GSAP enhances motion */
+
+[data-animate] {
+  /* Visible by default so content never stays hidden if JS fails */
+  opacity: 1;
+  transform: none;
+}
+
+.reveal-img {
+  overflow: hidden;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+  .hero__img,
+  .hero__video { transform: none !important; }
+  .hero__scroll-line { animation: none; }
+}

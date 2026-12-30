@@ -1,0 +1,5 @@
+# Block all direct access to storage (JSON, SQLite, backups)
+<IfModule mod_authz_core.c>
+  Require all denied
+</IfModule>
+Deny from all

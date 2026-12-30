@@ -1,0 +1,15 @@
+User-agent: *
+Allow: /
+
+Allow: /assets/
+Allow: /services/
+Allow: /locations/
+
+Disallow: /config/
+Disallow: /includes/
+Disallow: /tools/
+Disallow: /.cursor/
+
+# Prefer dynamic robots via Apache rewrite (robots.php).
+# Sitemap is emitted dynamically with the correct host — see robots.php / sitemap.php
+Sitemap: /rainish/sitemap.php

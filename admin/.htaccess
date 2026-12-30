@@ -1,0 +1,7 @@
+# Admin panel — block content/config if nested; allow PHP apps
+Options -Indexes
+
+<IfModule mod_headers.c>
+  Header set X-Frame-Options "SAMEORIGIN"
+  Header set X-Content-Type-Options "nosniff"
+</IfModule>

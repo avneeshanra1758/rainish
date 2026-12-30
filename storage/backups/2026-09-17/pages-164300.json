@@ -1,0 +1,219 @@
+{
+    "home": {
+        "hero_title": "Premium Aluminium & uPVC<br> Doors & Windows",
+        "hero_sub": "Modern architectural solutions for homes & commercial spaces — aluminium sliding doors & windows, glass railing, skylights and premium uPVC systems.",
+        "hero_pills": [
+            "Aluminium Sliding Doors",
+            "Glass Railing & Skylights",
+            "uPVC Windows & Doors"
+        ],
+        "intro_eyebrow": "About RAINISH INDIA",
+        "intro_title": "Aluminium & uPVC Doors, Windows, Glass Railing & Skylights",
+        "intro_lead": "We provide premium aluminium sliding doors and windows, architectural glass railing, skylights and modern uPVC systems for homes, villas, apartments, offices and commercial projects.",
+        "intro_body": "From consultation and site measurement to custom fabrication and professional installation, every recommendation stays practical — the right product for each opening, finished for modern Indian architecture.",
+        "products_title": "Aluminium First — Then uPVC",
+        "products_sub": "Premium aluminium sliding doors & windows lead the range, followed by glass railing, skylights and modern uPVC systems.",
+        "hero_video": "assets/uploads/general/20260917-162218-f108a355.mp4",
+        "hero_poster": "assets/images/hero/hero-main.jpg",
+        "hero_fallback_image": "assets/images/hero/hero-main.jpg",
+        "hero_btn_primary": "Get a Free Quote",
+        "hero_btn_whatsapp": "WhatsApp Us",
+        "hero_btn_explore": "Explore Products",
+        "hero_wa_message": "Hello RAINISH INDIA, I need Aluminium Sliding Doors and Windows in Ghaziabad.",
+        "trust_items": [
+            {
+                "icon": "fa-solid fa-door-open",
+                "title": "Aluminium Focus",
+                "text": "Sliding doors & windows first"
+            },
+            {
+                "icon": "fa-solid fa-ruler-combined",
+                "title": "Custom Designs",
+                "text": "Made to your opening size"
+            },
+            {
+                "icon": "fa-solid fa-layer-group",
+                "title": "uPVC Systems",
+                "text": "Windows, doors & patio access"
+            },
+            {
+                "icon": "fa-solid fa-screwdriver-wrench",
+                "title": "Pro Installation",
+                "text": "Smooth, durable everyday use"
+            }
+        ],
+        "intro_points": [
+            "Free product consultation",
+            "Custom sizes & designs",
+            "Professional installation"
+        ],
+        "intro_image": "assets/images/about/about-workspace.jpg",
+        "intro_badge_title": "Precision Fit",
+        "intro_badge_text": "Measured · Fabricated · Installed",
+        "intro_btn_primary": "About Us",
+        "intro_btn_secondary": "View Aluminium",
+        "products_eyebrow": "Product Range",
+        "aluminium_eyebrow": "Featured Aluminium",
+        "aluminium_title": "Sliding Doors & Windows First",
+        "aluminium_sub": "Premium aluminium systems for modern façades — starting with sliding doors and windows.",
+        "upvc_eyebrow": "uPVC Collection",
+        "upvc_title": "Premium uPVC Doors & Windows",
+        "upvc_sub": "Modern residential systems with smooth operation, low maintenance and energy-conscious comfort.",
+        "why_eyebrow": "Why Choose Us",
+        "why_title": "Built for Modern Architecture",
+        "why_items": [
+            {
+                "icon": "fa-solid fa-door-open",
+                "title": "Premium Aluminium Solutions",
+                "text": "Sliding doors, windows, railings and skylights with a refined architectural finish."
+            },
+            {
+                "icon": "fa-solid fa-window-restore",
+                "title": "Modern uPVC Systems",
+                "text": "Comfort-focused windows and doors for apartments, homes and everyday living."
+            },
+            {
+                "icon": "fa-solid fa-pen-ruler",
+                "title": "Customised Designs",
+                "text": "Sizes, finishes and configurations matched to your openings and project brief."
+            },
+            {
+                "icon": "fa-solid fa-gem",
+                "title": "Quality Materials",
+                "text": "Durable systems selected for smooth operation and long-term outdoor performance."
+            },
+            {
+                "icon": "fa-solid fa-screwdriver-wrench",
+                "title": "Professional Installation",
+                "text": "Careful fitting focused on alignment, sealing and everyday usability."
+            },
+            {
+                "icon": "fa-solid fa-building",
+                "title": "Residential & Commercial",
+                "text": "Homes, villas, offices, hotels, retail spaces and modern architectural projects."
+            }
+        ],
+        "apps_eyebrow": "Applications",
+        "apps_title": "Spaces We Design For",
+        "apps_sub": "Aluminium and uPVC solutions for residential, commercial and architectural projects.",
+        "apps_items": [
+            {
+                "image": "assets/images/applications/luxury-homes.jpg",
+                "label": "Residential Homes"
+            },
+            {
+                "image": "assets/images/applications/apartments.jpg",
+                "label": "Apartments"
+            },
+            {
+                "image": "assets/images/applications/villas.jpg",
+                "label": "Villas"
+            },
+            {
+                "image": "assets/images/applications/offices.jpg",
+                "label": "Offices"
+            },
+            {
+                "image": "assets/images/applications/commercial.jpg",
+                "label": "Commercial Buildings"
+            },
+            {
+                "image": "assets/images/applications/hotels.jpg",
+                "label": "Hotels"
+            },
+            {
+                "image": "assets/images/applications/retail.jpg",
+                "label": "Retail Spaces"
+            },
+            {
+                "image": "assets/images/applications/balconies-terraces.jpg",
+                "label": "Balconies & Terraces"
+            }
+        ],
+        "process_eyebrow": "Our Process",
+        "process_title": "From Consultation to Installation",
+        "process_steps": [
+            {
+                "num": "01",
+                "title": "Consult",
+                "text": "Openings, design preference and timeline."
+            },
+            {
+                "num": "02",
+                "title": "Measure",
+                "text": "Accurate on-site survey before fabrication."
+            },
+            {
+                "num": "03",
+                "title": "Select",
+                "text": "Aluminium or uPVC, finishes and hardware."
+            },
+            {
+                "num": "04",
+                "title": "Fabricate",
+                "text": "Made-to-measure with fit and finish focus."
+            },
+            {
+                "num": "05",
+                "title": "Install",
+                "text": "Delivery and professional installation."
+            }
+        ],
+        "gallery_eyebrow": "Gallery",
+        "gallery_title": "Doors, Windows, Railings & Skylights",
+        "cta_eyebrow": "Start Your Project",
+        "cta_title": "Need Aluminium Sliding Doors or uPVC Windows?",
+        "cta_text": "Enquire now for a free quote — share opening photos on WhatsApp or visit us at Sadikpur, Wave City."
+    },
+    "about": {
+        "hero_eyebrow": "About Us",
+        "hero_title": "Premium Aluminium & uPVC Doors and Windows",
+        "hero_lead": "RAINISH INDIA provides aluminium sliding doors & windows, aluminium glass railing, architectural skylights and modern uPVC systems for residential and commercial spaces.",
+        "section_title": "Aluminium-Focused Architectural Products",
+        "section_lead": "Based in Wave City, Ghaziabad, we help homeowners, architects, interior designers and builders specify premium aluminium and uPVC doors and windows that suit modern Indian architecture.",
+        "section_body": "<p>Our product range centres on aluminium sliding doors and windows, lift &amp; slide and fold &amp; slide systems, aluminium glass railing, skylights and a complete uPVC window and door collection — with custom sizes, quality materials and professional installation.</p><p>We keep recommendations practical. Each opening is reviewed for use, design intent and everyday operation so aluminium or uPVC is chosen for the right reason — durability, smooth performance, natural light and a modern architectural finish.</p>",
+        "values": [
+            {
+                "title": "Premium Aluminium Solutions",
+                "text": "Sliding doors & windows, casements, lift & slide, fold & slide, French doors and more."
+            },
+            {
+                "title": "Aluminium Glass Railing",
+                "text": "Clean architectural finishes for balconies, staircases and terraces."
+            },
+            {
+                "title": "Architectural Skylights",
+                "text": "Daylight solutions for residential and commercial interiors."
+            },
+            {
+                "title": "Modern uPVC Systems",
+                "text": "Sliding, casement, tilt & turn windows and a full door range for everyday comfort."
+            },
+            {
+                "title": "Customised Designs",
+                "text": "Made-to-measure sizes, finishes and configurations for real openings."
+            },
+            {
+                "title": "Professional Installation",
+                "text": "Careful fitting with attention to alignment, sealing and smooth operation."
+            }
+        ],
+        "closing_title": "Clear Consultation & Enquiry",
+        "closing_body": "<p>Whether you need aluminium sliding doors for a villa terrace, uPVC windows for an apartment, glass railing for a balcony or skylights for a bright interior, we keep communication clear: what is recommended, why it suits the opening, and how measurement, fabrication and installation will proceed.</p><p>Visit us at Plot No. 160, Sadikpur, Near SKA DIVINE, Wave City, Ghaziabad — or call and WhatsApp to begin a consultation.</p>",
+        "hero_image": "assets/images/about/about-hero.jpg",
+        "section_image": "assets/images/about/about-workspace.jpg",
+        "values_eyebrow": "What We Offer",
+        "values_title": "From Enquiry to Installation"
+    },
+    "projects": {
+        "hero_eyebrow": "Gallery",
+        "hero_title": "Aluminium Doors, Windows, Glass Railing & Skylights",
+        "hero_lead": "Product-focused inspiration for modern homes, apartments, offices and commercial buildings.",
+        "hero_image": "assets/images/projects/project-sliding-doors-01.jpg"
+    },
+    "contact": {
+        "hero_eyebrow": "Contact",
+        "hero_title": "Get in Touch",
+        "hero_lead": "Call, WhatsApp or visit our Wave City showroom for aluminium & uPVC doors and windows."
+    }
+}

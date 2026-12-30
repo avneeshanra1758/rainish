@@ -1,0 +1,1879 @@
+[
+    {
+        "name": "Wave City",
+        "slug": "wave-city",
+        "city": "Ghaziabad",
+        "region": "ghaziabad",
+        "type": "villa",
+        "focus": "aluminium-windows",
+        "traits": [
+            "modern villas and independent homes",
+            "large glazing and balcony doors",
+            "architectural aluminium elevations"
+        ],
+        "apps": [
+            "Villas",
+            "Luxury Homes",
+            "Apartments",
+            "Clubhouses"
+        ],
+        "related_locations": [
+            "mahurali",
+            "dasna",
+            "siddharth-vihar",
+            "raj-nagar-extension",
+            "govindpuram",
+            "greater-noida"
+        ],
+        "card": "Premium fenestration for modern villas, homes and apartments in Wave City, Ghaziabad.",
+        "hero_image": "assets/images/applications/villas.jpg"
+    },
+    {
+        "name": "Raj Nagar Extension",
+        "slug": "raj-nagar-extension",
+        "city": "Ghaziabad",
+        "region": "ghaziabad",
+        "type": "apartment",
+        "focus": "upvc-windows",
+        "traits": [
+            "high-rise residential apartments",
+            "balcony sliding doors and living-room windows",
+            "replacement and upgrade projects"
+        ],
+        "apps": [
+            "Apartments",
+            "Homes",
+            "Offices"
+        ],
+        "related_locations": [
+            "siddharth-vihar",
+            "raj-nagar",
+            "sanjay-nagar",
+            "morta",
+            "guldhar",
+            "wave-city"
+        ],
+        "card": "Window and door solutions for apartments and homes in Raj Nagar Extension.",
+        "hero_image": "assets/images/locations/raj-nagar-extension.jpg"
+    },
+    {
+        "name": "Raj Nagar",
+        "slug": "raj-nagar",
+        "city": "Ghaziabad",
+        "region": "ghaziabad",
+        "type": "mixed",
+        "focus": "mixed",
+        "traits": [
+            "established residential neighbourhoods",
+            "balcony and street-facing openings",
+            "mixed aluminium and uPVC upgrades"
+        ],
+        "apps": [
+            "Homes",
+            "Apartments",
+            "Retail Spaces"
+        ],
+        "related_locations": [
+            "raj-nagar-extension",
+            "kavi-nagar",
+            "shastri-nagar",
+            "sanjay-nagar",
+            "nehru-nagar",
+            "govindpuram"
+        ],
+        "card": "Custom aluminium & uPVC windows and doors for Raj Nagar homes and shops."
+    },
+    {
+        "name": "Kavi Nagar",
+        "slug": "kavi-nagar",
+        "city": "Ghaziabad",
+        "region": "ghaziabad",
+        "type": "mixed",
+        "focus": "aluminium-doors",
+        "traits": [
+            "compact residential plots",
+            "living-room and balcony openings",
+            "secure everyday door systems"
+        ],
+        "apps": [
+            "Homes",
+            "Apartments"
+        ],
+        "related_locations": [
+            "raj-nagar",
+            "shastri-nagar",
+            "nehru-nagar",
+            "vijay-nagar",
+            "sanjay-nagar",
+            "govindpuram"
+        ],
+        "card": "Practical window and door upgrades for Kavi Nagar residences."
+    },
+    {
+        "name": "Shastri Nagar",
+        "slug": "shastri-nagar",
+        "city": "Ghaziabad",
+        "region": "ghaziabad",
+        "type": "mixed",
+        "focus": "upvc-doors",
+        "traits": [
+            "family homes and older openings",
+            "replacement-friendly sizes",
+            "balcony and rear courtyard access"
+        ],
+        "apps": [
+            "Homes",
+            "Apartments"
+        ],
+        "related_locations": [
+            "kavi-nagar",
+            "nehru-nagar",
+            "raj-nagar",
+            "vijay-nagar",
+            "govindpuram",
+            "sanjay-nagar"
+        ],
+        "card": "uPVC and aluminium fenestration for Shastri Nagar homes."
+    },
+    {
+        "name": "Nehru Nagar",
+        "slug": "nehru-nagar",
+        "city": "Ghaziabad",
+        "region": "ghaziabad",
+        "type": "mixed",
+        "focus": "upvc-windows",
+        "traits": [
+            "mid-density residential streets",
+            "bedroom and balcony windows",
+            "dust-conscious sealing needs"
+        ],
+        "apps": [
+            "Homes",
+            "Apartments",
+            "Offices"
+        ],
+        "related_locations": [
+            "shastri-nagar",
+            "kavi-nagar",
+            "raj-nagar",
+            "vijay-nagar",
+            "pratap-vihar",
+            "govindpuram"
+        ],
+        "card": "Window solutions for Nehru Nagar homes and small offices."
+    },
+    {
+        "name": "Indirapuram",
+        "slug": "indirapuram",
+        "city": "Ghaziabad",
+        "region": "ghaziabad",
+        "type": "apartment",
+        "focus": "aluminium-windows",
+        "traits": [
+            "apartments and residential interiors",
+            "balconies and large glass openings",
+            "sound-conscious and ventilation-focused rooms"
+        ],
+        "apps": [
+            "Apartments",
+            "Homes",
+            "Offices",
+            "Retail Spaces"
+        ],
+        "related_locations": [
+            "ahinsa-khand",
+            "niti-khand",
+            "nyay-khand",
+            "vaishali",
+            "vasundhara",
+            "kaushambi"
+        ],
+        "card": "Aluminium & uPVC windows and doors for Indirapuram apartments and homes.",
+        "hero_image": "assets/images/applications/apartments.jpg"
+    },
+    {
+        "name": "Vaishali",
+        "slug": "vaishali",
+        "city": "Ghaziabad",
+        "region": "ghaziabad",
+        "type": "apartment",
+        "focus": "upvc-windows",
+        "traits": [
+            "society apartments and builder floors",
+            "balcony sliding systems",
+            "living and bedroom window upgrades"
+        ],
+        "apps": [
+            "Apartments",
+            "Homes",
+            "Offices"
+        ],
+        "related_locations": [
+            "vaishali-sector-1",
+            "vaishali-sector-3",
+            "vasundhara",
+            "indirapuram",
+            "kaushambi",
+            "sahibabad"
+        ],
+        "card": "Fenestration for Vaishali apartments, homes and workspaces."
+    },
+    {
+        "name": "Vasundhara",
+        "slug": "vasundhara",
+        "city": "Ghaziabad",
+        "region": "ghaziabad",
+        "type": "apartment",
+        "focus": "mixed",
+        "traits": [
+            "planned sectors and apartments",
+            "balcony and façade openings",
+            "coordinated multi-flat upgrades"
+        ],
+        "apps": [
+            "Apartments",
+            "Homes",
+            "Retail Spaces"
+        ],
+        "related_locations": [
+            "vasundhara-sector-1",
+            "vasundhara-sector-3",
+            "vaishali",
+            "indirapuram",
+            "kaushambi",
+            "sahibabad"
+        ],
+        "card": "Custom windows and doors for Vasundhara homes and apartments."
+    },
+    {
+        "name": "Kaushambi",
+        "slug": "kaushambi",
+        "city": "Ghaziabad",
+        "region": "ghaziabad",
+        "type": "mixed",
+        "focus": "aluminium-doors",
+        "traits": [
+            "metro-accessible residences",
+            "balcony and living openings",
+            "commercial-facing ground floors"
+        ],
+        "apps": [
+            "Apartments",
+            "Homes",
+            "Retail Spaces",
+            "Offices"
+        ],
+        "related_locations": [
+            "vaishali",
+            "vasundhara",
+            "sahibabad",
+            "indirapuram",
+            "anand-vihar",
+            "mayur-vihar"
+        ],
+        "card": "Aluminium doors and uPVC windows for Kaushambi properties."
+    },
+    {
+        "name": "Crossings Republik",
+        "slug": "crossings-republik",
+        "city": "Ghaziabad",
+        "region": "ghaziabad",
+        "type": "township",
+        "focus": "aluminium-windows",
+        "traits": [
+            "township apartments and high-rises",
+            "uniform balcony patterns",
+            "large community residential openings"
+        ],
+        "apps": [
+            "Apartments",
+            "Homes",
+            "Clubhouses"
+        ],
+        "related_locations": [
+            "nh-24-ghaziabad",
+            "duhai",
+            "guldhar",
+            "muradnagar",
+            "modi-nagar",
+            "wave-city"
+        ],
+        "card": "Window & door packages for Crossings Republik residences."
+    },
+    {
+        "name": "Siddharth Vihar",
+        "slug": "siddharth-vihar",
+        "city": "Ghaziabad",
+        "region": "ghaziabad",
+        "type": "apartment",
+        "focus": "upvc-doors",
+        "traits": [
+            "newer residential clusters",
+            "balcony sliding doors",
+            "modern apartment fenestration"
+        ],
+        "apps": [
+            "Apartments",
+            "Homes"
+        ],
+        "related_locations": [
+            "raj-nagar-extension",
+            "wave-city",
+            "pratap-vihar",
+            "govindpuram",
+            "morta",
+            "guldhar"
+        ],
+        "card": "Modern apartment windows and doors in Siddharth Vihar."
+    },
+    {
+        "name": "Pratap Vihar",
+        "slug": "pratap-vihar",
+        "city": "Ghaziabad",
+        "region": "ghaziabad",
+        "type": "mixed",
+        "focus": "mixed",
+        "traits": [
+            "residential societies",
+            "bedroom and balcony openings",
+            "practical replacement projects"
+        ],
+        "apps": [
+            "Homes",
+            "Apartments"
+        ],
+        "related_locations": [
+            "vijay-nagar",
+            "sanjay-nagar",
+            "govindpuram",
+            "siddharth-vihar",
+            "nehru-nagar",
+            "raj-nagar-extension"
+        ],
+        "card": "Aluminium and uPVC solutions for Pratap Vihar homes."
+    },
+    {
+        "name": "Vijay Nagar",
+        "slug": "vijay-nagar",
+        "city": "Ghaziabad",
+        "region": "ghaziabad",
+        "type": "mixed",
+        "focus": "upvc-windows",
+        "traits": [
+            "established residential blocks",
+            "street-facing windows",
+            "balcony door upgrades"
+        ],
+        "apps": [
+            "Homes",
+            "Apartments",
+            "Retail Spaces"
+        ],
+        "related_locations": [
+            "pratap-vihar",
+            "sanjay-nagar",
+            "govindpuram",
+            "nehru-nagar",
+            "shastri-nagar",
+            "kavi-nagar"
+        ],
+        "card": "Window and door upgrades for Vijay Nagar residences."
+    },
+    {
+        "name": "Sanjay Nagar",
+        "slug": "sanjay-nagar",
+        "city": "Ghaziabad",
+        "region": "ghaziabad",
+        "type": "mixed",
+        "focus": "aluminium-windows",
+        "traits": [
+            "mixed residential density",
+            "living-room daylight needs",
+            "custom-sized replacements"
+        ],
+        "apps": [
+            "Homes",
+            "Apartments"
+        ],
+        "related_locations": [
+            "vijay-nagar",
+            "pratap-vihar",
+            "raj-nagar",
+            "govindpuram",
+            "raj-nagar-extension",
+            "kavi-nagar"
+        ],
+        "card": "Custom fenestration for Sanjay Nagar homes and flats."
+    },
+    {
+        "name": "Govindpuram",
+        "slug": "govindpuram",
+        "city": "Ghaziabad",
+        "region": "ghaziabad",
+        "type": "mixed",
+        "focus": "mixed",
+        "traits": [
+            "dense residential fabric",
+            "balcony and courtyard openings",
+            "affordable upgrade pathways"
+        ],
+        "apps": [
+            "Homes",
+            "Apartments",
+            "Retail Spaces"
+        ],
+        "related_locations": [
+            "pratap-vihar",
+            "vijay-nagar",
+            "sanjay-nagar",
+            "wave-city",
+            "raj-nagar-extension",
+            "dasna"
+        ],
+        "card": "Windows and doors for Govindpuram homes and local shops."
+    },
+    {
+        "name": "Mahurali",
+        "slug": "mahurali",
+        "city": "Ghaziabad",
+        "region": "ghaziabad-nearby",
+        "type": "villa",
+        "focus": "aluminium-doors",
+        "traits": [
+            "developing residential pockets near Wave City",
+            "villa-style openings",
+            "garden-facing doors"
+        ],
+        "apps": [
+            "Villas",
+            "Homes"
+        ],
+        "related_locations": [
+            "wave-city",
+            "dasna",
+            "lal-kuan",
+            "siddharth-vihar",
+            "govindpuram",
+            "greater-noida"
+        ],
+        "card": "Aluminium doors and windows for Mahurali homes."
+    },
+    {
+        "name": "Dasna",
+        "slug": "dasna",
+        "city": "Ghaziabad",
+        "region": "ghaziabad-nearby",
+        "type": "mixed",
+        "focus": "upvc-windows",
+        "traits": [
+            "highway-adjacent residences",
+            "dust and traffic noise considerations",
+            "secure locking preferences"
+        ],
+        "apps": [
+            "Homes",
+            "Apartments",
+            "Commercial Buildings"
+        ],
+        "related_locations": [
+            "wave-city",
+            "mahurali",
+            "lal-kuan",
+            "nh-24-ghaziabad",
+            "govindpuram",
+            "crossings-republik"
+        ],
+        "card": "Practical uPVC and aluminium fenestration for Dasna."
+    },
+    {
+        "name": "Lal Kuan",
+        "slug": "lal-kuan",
+        "city": "Ghaziabad",
+        "region": "ghaziabad-nearby",
+        "type": "mixed",
+        "focus": "mixed",
+        "traits": [
+            "peri-urban homes",
+            "wide plot openings",
+            "balcony and verandah doors"
+        ],
+        "apps": [
+            "Homes",
+            "Villas"
+        ],
+        "related_locations": [
+            "dasna",
+            "mahurali",
+            "wave-city",
+            "nh-24-ghaziabad",
+            "duhai",
+            "guldhar"
+        ],
+        "card": "Custom windows and doors for Lal Kuan properties."
+    },
+    {
+        "name": "NH 24 Ghaziabad",
+        "slug": "nh-24-ghaziabad",
+        "city": "Ghaziabad",
+        "region": "ghaziabad-nearby",
+        "type": "commercial",
+        "focus": "aluminium-windows",
+        "traits": [
+            "highway-facing commercial and residential stock",
+            "larger glass fronts",
+            "durable daily operation"
+        ],
+        "apps": [
+            "Commercial Buildings",
+            "Retail Spaces",
+            "Homes",
+            "Hotels"
+        ],
+        "related_locations": [
+            "crossings-republik",
+            "dasna",
+            "duhai",
+            "sahibabad",
+            "mohan-nagar",
+            "indirapuram"
+        ],
+        "card": "Fenestration for NH 24 Ghaziabad homes and commercial fronts."
+    },
+    {
+        "name": "Sahibabad",
+        "slug": "sahibabad",
+        "city": "Ghaziabad",
+        "region": "ghaziabad",
+        "type": "mixed",
+        "focus": "aluminium-doors",
+        "traits": [
+            "industrial-adjacent residential pockets",
+            "secure doors and windows",
+            "commercial shuttered fronts"
+        ],
+        "apps": [
+            "Homes",
+            "Offices",
+            "Retail Spaces",
+            "Commercial Buildings"
+        ],
+        "related_locations": [
+            "rajendra-nagar",
+            "mohan-nagar",
+            "shalimar-garden",
+            "kaushambi",
+            "vaishali",
+            "arthala"
+        ],
+        "card": "Aluminium & uPVC solutions for Sahibabad homes and businesses."
+    },
+    {
+        "name": "Rajendra Nagar",
+        "slug": "rajendra-nagar",
+        "city": "Ghaziabad",
+        "region": "ghaziabad",
+        "type": "mixed",
+        "focus": "upvc-windows",
+        "traits": [
+            "residential colonies",
+            "bedroom comfort windows",
+            "balcony sliding doors"
+        ],
+        "apps": [
+            "Homes",
+            "Apartments"
+        ],
+        "related_locations": [
+            "sahibabad",
+            "shalimar-garden",
+            "mohan-nagar",
+            "loni",
+            "arthala",
+            "kaushambi"
+        ],
+        "card": "Window upgrades for Rajendra Nagar homes."
+    },
+    {
+        "name": "Shalimar Garden",
+        "slug": "shalimar-garden",
+        "city": "Ghaziabad",
+        "region": "ghaziabad-nearby",
+        "type": "mixed",
+        "focus": "mixed",
+        "traits": [
+            "dense builder floors",
+            "street noise considerations",
+            "compact balcony openings"
+        ],
+        "apps": [
+            "Homes",
+            "Apartments"
+        ],
+        "related_locations": [
+            "sahibabad",
+            "rajendra-nagar",
+            "loni",
+            "loni-road",
+            "mohan-nagar",
+            "east-delhi"
+        ],
+        "card": "Custom windows and doors for Shalimar Garden residences."
+    },
+    {
+        "name": "Loni",
+        "slug": "loni",
+        "city": "Ghaziabad",
+        "region": "ghaziabad-nearby",
+        "type": "mixed",
+        "focus": "upvc-doors",
+        "traits": [
+            "expanding residential demand",
+            "practical balcony doors",
+            "replacement of older frames"
+        ],
+        "apps": [
+            "Homes",
+            "Apartments",
+            "Retail Spaces"
+        ],
+        "related_locations": [
+            "loni-road",
+            "shalimar-garden",
+            "rajendra-nagar",
+            "sahibabad",
+            "hindon-vihar",
+            "east-delhi"
+        ],
+        "card": "uPVC doors and windows for Loni homes."
+    },
+    {
+        "name": "Loni Road",
+        "slug": "loni-road",
+        "city": "Ghaziabad",
+        "region": "ghaziabad-nearby",
+        "type": "mixed",
+        "focus": "aluminium-windows",
+        "traits": [
+            "corridor residential and shops",
+            "street-facing fenestration",
+            "durable everyday hardware"
+        ],
+        "apps": [
+            "Homes",
+            "Retail Spaces",
+            "Offices"
+        ],
+        "related_locations": [
+            "loni",
+            "shalimar-garden",
+            "sahibabad",
+            "hindon-vihar",
+            "arthala",
+            "east-delhi"
+        ],
+        "card": "Windows and doors along Loni Road properties."
+    },
+    {
+        "name": "Mohan Nagar",
+        "slug": "mohan-nagar",
+        "city": "Ghaziabad",
+        "region": "ghaziabad",
+        "type": "commercial",
+        "focus": "aluminium-windows",
+        "traits": [
+            "commercial and residential mix",
+            "office daylight needs",
+            "aluminium doors and windows"
+        ],
+        "apps": [
+            "Offices",
+            "Retail Spaces",
+            "Homes",
+            "Commercial Buildings"
+        ],
+        "related_locations": [
+            "sahibabad",
+            "arthala",
+            "rajendra-nagar",
+            "kaushambi",
+            "vaishali",
+            "nh-24-ghaziabad"
+        ],
+        "card": "Commercial and home fenestration in Mohan Nagar."
+    },
+    {
+        "name": "Arthala",
+        "slug": "arthala",
+        "city": "Ghaziabad",
+        "region": "ghaziabad",
+        "type": "mixed",
+        "focus": "mixed",
+        "traits": [
+            "residential pockets near industrial edges",
+            "secure locking",
+            "low-maintenance frames"
+        ],
+        "apps": [
+            "Homes",
+            "Apartments",
+            "Commercial Buildings"
+        ],
+        "related_locations": [
+            "mohan-nagar",
+            "sahibabad",
+            "hindon-vihar",
+            "morta",
+            "rajendra-nagar",
+            "loni"
+        ],
+        "card": "Aluminium & uPVC fenestration for Arthala."
+    },
+    {
+        "name": "Hindon Vihar",
+        "slug": "hindon-vihar",
+        "city": "Ghaziabad",
+        "region": "ghaziabad-nearby",
+        "type": "mixed",
+        "focus": "upvc-windows",
+        "traits": [
+            "residential localities",
+            "ventilation-focused rooms",
+            "balcony comfort"
+        ],
+        "apps": [
+            "Homes",
+            "Apartments"
+        ],
+        "related_locations": [
+            "arthala",
+            "loni",
+            "sahibabad",
+            "morta",
+            "mohan-nagar",
+            "rajendra-nagar"
+        ],
+        "card": "Window solutions for Hindon Vihar homes."
+    },
+    {
+        "name": "Morta",
+        "slug": "morta",
+        "city": "Ghaziabad",
+        "region": "ghaziabad-nearby",
+        "type": "mixed",
+        "focus": "mixed",
+        "traits": [
+            "growing residential stretches",
+            "new-build openings",
+            "villa and apartment mix"
+        ],
+        "apps": [
+            "Homes",
+            "Villas",
+            "Apartments"
+        ],
+        "related_locations": [
+            "guldhar",
+            "raj-nagar-extension",
+            "siddharth-vihar",
+            "duhai",
+            "wave-city",
+            "arthala"
+        ],
+        "card": "Custom windows and doors for Morta properties."
+    },
+    {
+        "name": "Duhai",
+        "slug": "duhai",
+        "city": "Ghaziabad",
+        "region": "ghaziabad-nearby",
+        "type": "mixed",
+        "focus": "aluminium-doors",
+        "traits": [
+            "NH-side residential growth",
+            "larger plot openings",
+            "garden and balcony doors"
+        ],
+        "apps": [
+            "Homes",
+            "Villas",
+            "Commercial Buildings"
+        ],
+        "related_locations": [
+            "guldhar",
+            "crossings-republik",
+            "nh-24-ghaziabad",
+            "muradnagar",
+            "morta",
+            "dasna"
+        ],
+        "card": "Aluminium doors and windows for Duhai homes."
+    },
+    {
+        "name": "Guldhar",
+        "slug": "guldhar",
+        "city": "Ghaziabad",
+        "region": "ghaziabad-nearby",
+        "type": "apartment",
+        "focus": "upvc-windows",
+        "traits": [
+            "apartment clusters",
+            "balcony sliding systems",
+            "modern society fenestration"
+        ],
+        "apps": [
+            "Apartments",
+            "Homes"
+        ],
+        "related_locations": [
+            "duhai",
+            "morta",
+            "raj-nagar-extension",
+            "crossings-republik",
+            "muradnagar",
+            "siddharth-vihar"
+        ],
+        "card": "uPVC windows and doors for Guldhar apartments."
+    },
+    {
+        "name": "Muradnagar",
+        "slug": "muradnagar",
+        "city": "Ghaziabad",
+        "region": "ghaziabad-nearby",
+        "type": "mixed",
+        "focus": "mixed",
+        "traits": [
+            "town residential stock",
+            "shop and home mix",
+            "practical replacements"
+        ],
+        "apps": [
+            "Homes",
+            "Retail Spaces",
+            "Apartments"
+        ],
+        "related_locations": [
+            "modi-nagar",
+            "duhai",
+            "guldhar",
+            "crossings-republik",
+            "meerut-road-ghaziabad",
+            "nh-24-ghaziabad"
+        ],
+        "card": "Fenestration for Muradnagar homes and shops."
+    },
+    {
+        "name": "Modi Nagar",
+        "slug": "modi-nagar",
+        "city": "Ghaziabad",
+        "region": "ghaziabad-nearby",
+        "type": "mixed",
+        "focus": "upvc-doors",
+        "traits": [
+            "town homes and apartments",
+            "balcony access doors",
+            "street-facing windows"
+        ],
+        "apps": [
+            "Homes",
+            "Apartments",
+            "Retail Spaces"
+        ],
+        "related_locations": [
+            "muradnagar",
+            "meerut-road-ghaziabad",
+            "duhai",
+            "crossings-republik",
+            "guldhar",
+            "nh-24-ghaziabad"
+        ],
+        "card": "uPVC doors and aluminium windows in Modi Nagar."
+    },
+    {
+        "name": "Meerut Road Ghaziabad",
+        "slug": "meerut-road-ghaziabad",
+        "city": "Ghaziabad",
+        "region": "ghaziabad-nearby",
+        "type": "commercial",
+        "focus": "aluminium-windows",
+        "traits": [
+            "corridor commercial plots",
+            "showroom-style glazing",
+            "durable door systems"
+        ],
+        "apps": [
+            "Commercial Buildings",
+            "Retail Spaces",
+            "Offices",
+            "Homes"
+        ],
+        "related_locations": [
+            "modi-nagar",
+            "muradnagar",
+            "nh-24-ghaziabad",
+            "duhai",
+            "crossings-republik",
+            "sahibabad"
+        ],
+        "card": "Commercial glazing and doors on Meerut Road, Ghaziabad."
+    },
+    {
+        "name": "Bulandshahr Road Industrial Area",
+        "slug": "bulandshahr-road-industrial-area",
+        "city": "Ghaziabad",
+        "region": "ghaziabad-nearby",
+        "type": "industrial",
+        "focus": "aluminium-doors",
+        "traits": [
+            "industrial and campus openings",
+            "repeatable fenestration packages",
+            "robust daily-use doors"
+        ],
+        "apps": [
+            "Commercial Buildings",
+            "Offices",
+            "Industrial Projects"
+        ],
+        "related_locations": [
+            "sahibabad",
+            "mohan-nagar",
+            "nh-24-ghaziabad",
+            "dasna",
+            "meerut-road-ghaziabad",
+            "greater-noida"
+        ],
+        "card": "Project fenestration for Bulandshahr Road Industrial Area."
+    },
+    {
+        "name": "Ahinsa Khand",
+        "slug": "ahinsa-khand",
+        "city": "Ghaziabad",
+        "region": "ghaziabad",
+        "type": "apartment",
+        "focus": "aluminium-windows",
+        "traits": [
+            "Indirapuram apartment living",
+            "balcony and living-room glass",
+            "society façade consistency"
+        ],
+        "apps": [
+            "Apartments",
+            "Homes"
+        ],
+        "related_locations": [
+            "indirapuram",
+            "niti-khand",
+            "nyay-khand",
+            "shakti-khand",
+            "vaishali",
+            "vasundhara"
+        ],
+        "card": "Aluminium & uPVC fenestration for Ahinsa Khand apartments."
+    },
+    {
+        "name": "Niti Khand",
+        "slug": "niti-khand",
+        "city": "Ghaziabad",
+        "region": "ghaziabad",
+        "type": "apartment",
+        "focus": "upvc-windows",
+        "traits": [
+            "high-density apartments",
+            "sound and dust awareness",
+            "sliding balcony doors"
+        ],
+        "apps": [
+            "Apartments",
+            "Homes"
+        ],
+        "related_locations": [
+            "indirapuram",
+            "ahinsa-khand",
+            "nyay-khand",
+            "abhay-khand",
+            "vaishali",
+            "kaushambi"
+        ],
+        "card": "Window and door solutions for Niti Khand."
+    },
+    {
+        "name": "Nyay Khand",
+        "slug": "nyay-khand",
+        "city": "Ghaziabad",
+        "region": "ghaziabad",
+        "type": "apartment",
+        "focus": "mixed",
+        "traits": [
+            "apartment balconies",
+            "bedroom comfort windows",
+            "custom replacements"
+        ],
+        "apps": [
+            "Apartments",
+            "Homes"
+        ],
+        "related_locations": [
+            "indirapuram",
+            "ahinsa-khand",
+            "niti-khand",
+            "shakti-khand",
+            "vaishali",
+            "vasundhara"
+        ],
+        "card": "Custom windows and doors for Nyay Khand flats."
+    },
+    {
+        "name": "Shakti Khand",
+        "slug": "shakti-khand",
+        "city": "Ghaziabad",
+        "region": "ghaziabad",
+        "type": "apartment",
+        "focus": "upvc-doors",
+        "traits": [
+            "residential towers and societies",
+            "balcony door upgrades",
+            "multi-opening packages"
+        ],
+        "apps": [
+            "Apartments",
+            "Homes"
+        ],
+        "related_locations": [
+            "indirapuram",
+            "ahinsa-khand",
+            "nyay-khand",
+            "abhay-khand",
+            "shipra-suncity",
+            "vaishali"
+        ],
+        "card": "uPVC doors and windows for Shakti Khand."
+    },
+    {
+        "name": "Abhay Khand",
+        "slug": "abhay-khand",
+        "city": "Ghaziabad",
+        "region": "ghaziabad",
+        "type": "apartment",
+        "focus": "aluminium-doors",
+        "traits": [
+            "apartment interiors",
+            "large living openings",
+            "modern sliding systems"
+        ],
+        "apps": [
+            "Apartments",
+            "Homes"
+        ],
+        "related_locations": [
+            "indirapuram",
+            "niti-khand",
+            "shakti-khand",
+            "shipra-suncity",
+            "vaishali",
+            "kaushambi"
+        ],
+        "card": "Aluminium doors and windows for Abhay Khand."
+    },
+    {
+        "name": "Shipra Suncity",
+        "slug": "shipra-suncity",
+        "city": "Ghaziabad",
+        "region": "ghaziabad",
+        "type": "apartment",
+        "focus": "mixed",
+        "traits": [
+            "gated society apartments",
+            "uniform balcony lines",
+            "interior daylight upgrades"
+        ],
+        "apps": [
+            "Apartments",
+            "Homes",
+            "Clubhouses"
+        ],
+        "related_locations": [
+            "indirapuram",
+            "abhay-khand",
+            "shakti-khand",
+            "vaishali",
+            "ahinsa-khand",
+            "noida-sector-62"
+        ],
+        "card": "Fenestration for Shipra Suncity apartments."
+    },
+    {
+        "name": "Vasundhara Sector 1",
+        "slug": "vasundhara-sector-1",
+        "city": "Ghaziabad",
+        "region": "ghaziabad",
+        "type": "apartment",
+        "focus": "upvc-windows",
+        "traits": [
+            "sector apartments",
+            "balcony sliding needs",
+            "bedroom casements"
+        ],
+        "apps": [
+            "Apartments",
+            "Homes"
+        ],
+        "related_locations": [
+            "vasundhara",
+            "vasundhara-sector-3",
+            "vasundhara-sector-5",
+            "vaishali",
+            "indirapuram",
+            "kaushambi"
+        ],
+        "card": "uPVC windows for Vasundhara Sector 1 homes."
+    },
+    {
+        "name": "Vasundhara Sector 3",
+        "slug": "vasundhara-sector-3",
+        "city": "Ghaziabad",
+        "region": "ghaziabad",
+        "type": "apartment",
+        "focus": "mixed",
+        "traits": [
+            "planned sector living",
+            "façade-facing openings",
+            "coordinated door-window packages"
+        ],
+        "apps": [
+            "Apartments",
+            "Homes"
+        ],
+        "related_locations": [
+            "vasundhara",
+            "vasundhara-sector-1",
+            "vasundhara-sector-5",
+            "vasundhara-sector-10",
+            "vaishali",
+            "sahibabad"
+        ],
+        "card": "Windows and doors for Vasundhara Sector 3."
+    },
+    {
+        "name": "Vasundhara Sector 5",
+        "slug": "vasundhara-sector-5",
+        "city": "Ghaziabad",
+        "region": "ghaziabad",
+        "type": "apartment",
+        "focus": "aluminium-windows",
+        "traits": [
+            "apartment daylight upgrades",
+            "slim-frame preferences",
+            "balcony connections"
+        ],
+        "apps": [
+            "Apartments",
+            "Homes"
+        ],
+        "related_locations": [
+            "vasundhara",
+            "vasundhara-sector-3",
+            "vasundhara-sector-10",
+            "vasundhara-sector-11",
+            "vaishali",
+            "indirapuram"
+        ],
+        "card": "Aluminium windows for Vasundhara Sector 5."
+    },
+    {
+        "name": "Vasundhara Sector 10",
+        "slug": "vasundhara-sector-10",
+        "city": "Ghaziabad",
+        "region": "ghaziabad",
+        "type": "apartment",
+        "focus": "upvc-doors",
+        "traits": [
+            "residential towers",
+            "balcony door replacements",
+            "secure locking"
+        ],
+        "apps": [
+            "Apartments",
+            "Homes"
+        ],
+        "related_locations": [
+            "vasundhara",
+            "vasundhara-sector-5",
+            "vasundhara-sector-11",
+            "vasundhara-sector-3",
+            "vaishali",
+            "kaushambi"
+        ],
+        "card": "uPVC doors for Vasundhara Sector 10 apartments."
+    },
+    {
+        "name": "Vasundhara Sector 11",
+        "slug": "vasundhara-sector-11",
+        "city": "Ghaziabad",
+        "region": "ghaziabad",
+        "type": "apartment",
+        "focus": "mixed",
+        "traits": [
+            "sector apartments",
+            "living-room glazing",
+            "custom measurement projects"
+        ],
+        "apps": [
+            "Apartments",
+            "Homes"
+        ],
+        "related_locations": [
+            "vasundhara",
+            "vasundhara-sector-10",
+            "vasundhara-sector-5",
+            "vaishali",
+            "indirapuram",
+            "sahibabad"
+        ],
+        "card": "Custom fenestration for Vasundhara Sector 11."
+    },
+    {
+        "name": "Vaishali Sector 1",
+        "slug": "vaishali-sector-1",
+        "city": "Ghaziabad",
+        "region": "ghaziabad",
+        "type": "apartment",
+        "focus": "upvc-windows",
+        "traits": [
+            "society flats",
+            "noise-aware rooms",
+            "balcony sliding"
+        ],
+        "apps": [
+            "Apartments",
+            "Homes"
+        ],
+        "related_locations": [
+            "vaishali",
+            "vaishali-sector-3",
+            "vaishali-sector-4",
+            "vasundhara",
+            "kaushambi",
+            "indirapuram"
+        ],
+        "card": "uPVC windows for Vaishali Sector 1."
+    },
+    {
+        "name": "Vaishali Sector 3",
+        "slug": "vaishali-sector-3",
+        "city": "Ghaziabad",
+        "region": "ghaziabad",
+        "type": "apartment",
+        "focus": "aluminium-doors",
+        "traits": [
+            "apartment balconies",
+            "modern sliding doors",
+            "interior light"
+        ],
+        "apps": [
+            "Apartments",
+            "Homes"
+        ],
+        "related_locations": [
+            "vaishali",
+            "vaishali-sector-1",
+            "vaishali-sector-4",
+            "vaishali-sector-5",
+            "vasundhara",
+            "kaushambi"
+        ],
+        "card": "Aluminium doors for Vaishali Sector 3 flats."
+    },
+    {
+        "name": "Vaishali Sector 4",
+        "slug": "vaishali-sector-4",
+        "city": "Ghaziabad",
+        "region": "ghaziabad",
+        "type": "apartment",
+        "focus": "mixed",
+        "traits": [
+            "residential societies",
+            "bedroom and balcony mix",
+            "replacement friendly"
+        ],
+        "apps": [
+            "Apartments",
+            "Homes"
+        ],
+        "related_locations": [
+            "vaishali",
+            "vaishali-sector-3",
+            "vaishali-sector-5",
+            "vasundhara",
+            "indirapuram",
+            "sahibabad"
+        ],
+        "card": "Windows and doors for Vaishali Sector 4."
+    },
+    {
+        "name": "Vaishali Sector 5",
+        "slug": "vaishali-sector-5",
+        "city": "Ghaziabad",
+        "region": "ghaziabad",
+        "type": "apartment",
+        "focus": "upvc-doors",
+        "traits": [
+            "apartment living",
+            "patio-style balcony doors",
+            "comfort sealing"
+        ],
+        "apps": [
+            "Apartments",
+            "Homes"
+        ],
+        "related_locations": [
+            "vaishali",
+            "vaishali-sector-4",
+            "vaishali-sector-3",
+            "kaushambi",
+            "vasundhara",
+            "anand-vihar"
+        ],
+        "card": "uPVC doors for Vaishali Sector 5."
+    },
+    {
+        "name": "Noida Sector 62",
+        "slug": "noida-sector-62",
+        "city": "Noida",
+        "region": "noida",
+        "type": "apartment",
+        "focus": "aluminium-windows",
+        "traits": [
+            "IT-corridor apartments and offices",
+            "large glazed living areas",
+            "contemporary aluminium preference"
+        ],
+        "apps": [
+            "Apartments",
+            "Offices",
+            "Homes"
+        ],
+        "related_locations": [
+            "noida-sector-63",
+            "noida-sector-71",
+            "indirapuram",
+            "shipra-suncity",
+            "noida-sector-74",
+            "noida-extension"
+        ],
+        "card": "Aluminium & uPVC fenestration for Noida Sector 62.",
+        "hero_image": "assets/images/applications/offices.jpg"
+    },
+    {
+        "name": "Noida Sector 63",
+        "slug": "noida-sector-63",
+        "city": "Noida",
+        "region": "noida",
+        "type": "commercial",
+        "focus": "aluminium-doors",
+        "traits": [
+            "office-heavy sector",
+            "aluminium entrance doors",
+            "durable commercial doors"
+        ],
+        "apps": [
+            "Offices",
+            "Commercial Buildings",
+            "Apartments"
+        ],
+        "related_locations": [
+            "noida-sector-62",
+            "noida-sector-71",
+            "noida-sector-74",
+            "indirapuram",
+            "noida-sector-75",
+            "noida-extension"
+        ],
+        "card": "Commercial windows and doors for Noida Sector 63."
+    },
+    {
+        "name": "Noida Sector 71",
+        "slug": "noida-sector-71",
+        "city": "Noida",
+        "region": "noida",
+        "type": "apartment",
+        "focus": "upvc-windows",
+        "traits": [
+            "residential high-rises",
+            "balcony systems",
+            "comfort-focused bedrooms"
+        ],
+        "apps": [
+            "Apartments",
+            "Homes"
+        ],
+        "related_locations": [
+            "noida-sector-62",
+            "noida-sector-74",
+            "noida-sector-75",
+            "noida-sector-76",
+            "noida-extension",
+            "indirapuram"
+        ],
+        "card": "uPVC windows for Noida Sector 71 apartments."
+    },
+    {
+        "name": "Noida Sector 74",
+        "slug": "noida-sector-74",
+        "city": "Noida",
+        "region": "noida",
+        "type": "apartment",
+        "focus": "mixed",
+        "traits": [
+            "dense apartment inventory",
+            "sliding balcony doors",
+            "modern interiors"
+        ],
+        "apps": [
+            "Apartments",
+            "Homes",
+            "Retail Spaces"
+        ],
+        "related_locations": [
+            "noida-sector-75",
+            "noida-sector-76",
+            "noida-sector-71",
+            "noida-sector-78",
+            "noida-extension",
+            "greater-noida-west"
+        ],
+        "card": "Windows and doors for Noida Sector 74."
+    },
+    {
+        "name": "Noida Sector 75",
+        "slug": "noida-sector-75",
+        "city": "Noida",
+        "region": "noida",
+        "type": "apartment",
+        "focus": "aluminium-doors",
+        "traits": [
+            "high-rise living",
+            "panoramic balcony openings",
+            "slim aluminium doors"
+        ],
+        "apps": [
+            "Apartments",
+            "Homes"
+        ],
+        "related_locations": [
+            "noida-sector-74",
+            "noida-sector-76",
+            "noida-sector-78",
+            "noida-sector-79",
+            "noida-extension",
+            "greater-noida-west"
+        ],
+        "card": "Aluminium doors for Noida Sector 75 homes."
+    },
+    {
+        "name": "Noida Sector 76",
+        "slug": "noida-sector-76",
+        "city": "Noida",
+        "region": "noida",
+        "type": "apartment",
+        "focus": "upvc-doors",
+        "traits": [
+            "apartment balconies",
+            "everyday sliding doors",
+            "custom sizes"
+        ],
+        "apps": [
+            "Apartments",
+            "Homes"
+        ],
+        "related_locations": [
+            "noida-sector-75",
+            "noida-sector-74",
+            "noida-sector-78",
+            "noida-sector-79",
+            "noida-sector-137",
+            "noida-extension"
+        ],
+        "card": "uPVC doors for Noida Sector 76 apartments."
+    },
+    {
+        "name": "Noida Sector 78",
+        "slug": "noida-sector-78",
+        "city": "Noida",
+        "region": "noida",
+        "type": "apartment",
+        "focus": "mixed",
+        "traits": [
+            "residential towers",
+            "living-room glass",
+            "façade consistency"
+        ],
+        "apps": [
+            "Apartments",
+            "Homes"
+        ],
+        "related_locations": [
+            "noida-sector-79",
+            "noida-sector-76",
+            "noida-sector-75",
+            "noida-sector-137",
+            "greater-noida-west",
+            "noida-extension"
+        ],
+        "card": "Custom fenestration for Noida Sector 78."
+    },
+    {
+        "name": "Noida Sector 79",
+        "slug": "noida-sector-79",
+        "city": "Noida",
+        "region": "noida",
+        "type": "apartment",
+        "focus": "aluminium-windows",
+        "traits": [
+            "newer apartment stock",
+            "slim window profiles",
+            "balcony integration"
+        ],
+        "apps": [
+            "Apartments",
+            "Homes"
+        ],
+        "related_locations": [
+            "noida-sector-78",
+            "noida-sector-76",
+            "noida-sector-137",
+            "greater-noida-west",
+            "noida-extension",
+            "noida-sector-75"
+        ],
+        "card": "Aluminium windows for Noida Sector 79."
+    },
+    {
+        "name": "Noida Sector 137",
+        "slug": "noida-sector-137",
+        "city": "Noida",
+        "region": "noida",
+        "type": "apartment",
+        "focus": "aluminium-windows",
+        "traits": [
+            "expressway-side high-rises",
+            "large glazed façades",
+            "wind-aware detailing"
+        ],
+        "apps": [
+            "Apartments",
+            "Homes",
+            "Clubhouses"
+        ],
+        "related_locations": [
+            "noida-sector-79",
+            "noida-sector-78",
+            "greater-noida-west",
+            "noida-extension",
+            "greater-noida",
+            "noida-sector-76"
+        ],
+        "card": "Aluminium & uPVC systems for Noida Sector 137."
+    },
+    {
+        "name": "Noida Extension",
+        "slug": "noida-extension",
+        "city": "Noida",
+        "region": "noida",
+        "type": "township",
+        "focus": "mixed",
+        "traits": [
+            "large residential townships",
+            "villa and apartment mix",
+            "multi-opening project packages"
+        ],
+        "apps": [
+            "Apartments",
+            "Villas",
+            "Homes",
+            "Clubhouses"
+        ],
+        "related_locations": [
+            "greater-noida-west",
+            "noida-sector-74",
+            "noida-sector-75",
+            "noida-sector-137",
+            "greater-noida",
+            "wave-city"
+        ],
+        "card": "Township fenestration for Noida Extension."
+    },
+    {
+        "name": "Greater Noida West",
+        "slug": "greater-noida-west",
+        "city": "Greater Noida",
+        "region": "noida",
+        "type": "township",
+        "focus": "aluminium-doors",
+        "traits": [
+            "high-rise townships",
+            "clubhouse glazing",
+            "apartment balcony systems"
+        ],
+        "apps": [
+            "Apartments",
+            "Villas",
+            "Homes",
+            "Clubhouses"
+        ],
+        "related_locations": [
+            "noida-extension",
+            "noida-sector-137",
+            "greater-noida",
+            "noida-sector-79",
+            "noida-sector-78",
+            "wave-city"
+        ],
+        "card": "Windows and doors for Greater Noida West projects."
+    },
+    {
+        "name": "Greater Noida",
+        "slug": "greater-noida",
+        "city": "Greater Noida",
+        "region": "noida",
+        "type": "township",
+        "focus": "aluminium-windows",
+        "traits": [
+            "planned city residential and institutional stock",
+            "wide plot glazing",
+            "architectural aluminium"
+        ],
+        "apps": [
+            "Villas",
+            "Apartments",
+            "Offices",
+            "Architectural Projects"
+        ],
+        "related_locations": [
+            "greater-noida-west",
+            "surajpur",
+            "dadri",
+            "noida-extension",
+            "noida-sector-137",
+            "wave-city"
+        ],
+        "card": "Premium fenestration across Greater Noida."
+    },
+    {
+        "name": "Surajpur",
+        "slug": "surajpur",
+        "city": "Greater Noida",
+        "region": "noida",
+        "type": "industrial",
+        "focus": "aluminium-doors",
+        "traits": [
+            "industrial and warehouse-adjacent openings",
+            "robust door systems",
+            "repeatable window packages"
+        ],
+        "apps": [
+            "Commercial Buildings",
+            "Offices",
+            "Industrial Projects"
+        ],
+        "related_locations": [
+            "greater-noida",
+            "dadri",
+            "greater-noida-west",
+            "bulandshahr-road-industrial-area",
+            "noida-extension",
+            "dasna"
+        ],
+        "card": "Project windows and doors for Surajpur."
+    },
+    {
+        "name": "Dadri",
+        "slug": "dadri",
+        "city": "Greater Noida",
+        "region": "noida",
+        "type": "mixed",
+        "focus": "upvc-windows",
+        "traits": [
+            "town and peri-urban homes",
+            "practical window upgrades",
+            "retail and commercial openings"
+        ],
+        "apps": [
+            "Homes",
+            "Retail Spaces",
+            "Commercial Buildings"
+        ],
+        "related_locations": [
+            "surajpur",
+            "greater-noida",
+            "greater-noida-west",
+            "noida-extension",
+            "dasna",
+            "wave-city"
+        ],
+        "card": "uPVC and aluminium solutions for Dadri."
+    },
+    {
+        "name": "East Delhi",
+        "slug": "east-delhi",
+        "city": "Delhi",
+        "region": "delhi",
+        "type": "delhi",
+        "focus": "mixed",
+        "traits": [
+            "builder floors and apartments",
+            "street noise and dust awareness",
+            "secure residential doors"
+        ],
+        "apps": [
+            "Homes",
+            "Apartments",
+            "Offices",
+            "Retail Spaces"
+        ],
+        "related_locations": [
+            "shahdara",
+            "mayur-vihar",
+            "patparganj",
+            "anand-vihar",
+            "preet-vihar",
+            "kaushambi"
+        ],
+        "card": "Aluminium & uPVC fenestration for East Delhi homes."
+    },
+    {
+        "name": "Shahdara",
+        "slug": "shahdara",
+        "city": "Delhi",
+        "region": "delhi",
+        "type": "delhi",
+        "focus": "upvc-windows",
+        "traits": [
+            "dense residential fabric",
+            "compact openings",
+            "replacement projects"
+        ],
+        "apps": [
+            "Homes",
+            "Apartments",
+            "Retail Spaces"
+        ],
+        "related_locations": [
+            "east-delhi",
+            "preet-vihar",
+            "anand-vihar",
+            "mayur-vihar",
+            "loni",
+            "shalimar-garden"
+        ],
+        "card": "Window upgrades for Shahdara residences."
+    },
+    {
+        "name": "Mayur Vihar",
+        "slug": "mayur-vihar",
+        "city": "Delhi",
+        "region": "delhi",
+        "type": "delhi",
+        "focus": "aluminium-windows",
+        "traits": [
+            "apartments and builder floors",
+            "balcony living",
+            "modern interior glazing"
+        ],
+        "apps": [
+            "Apartments",
+            "Homes",
+            "Offices"
+        ],
+        "related_locations": [
+            "patparganj",
+            "anand-vihar",
+            "preet-vihar",
+            "east-delhi",
+            "kaushambi",
+            "vaishali"
+        ],
+        "card": "Aluminium windows for Mayur Vihar homes."
+    },
+    {
+        "name": "Patparganj",
+        "slug": "patparganj",
+        "city": "Delhi",
+        "region": "delhi",
+        "type": "delhi",
+        "focus": "aluminium-doors",
+        "traits": [
+            "residential and commercial mix",
+            "balcony and shop openings",
+            "durable hardware"
+        ],
+        "apps": [
+            "Homes",
+            "Apartments",
+            "Retail Spaces",
+            "Offices"
+        ],
+        "related_locations": [
+            "mayur-vihar",
+            "anand-vihar",
+            "preet-vihar",
+            "east-delhi",
+            "kaushambi",
+            "vaishali"
+        ],
+        "card": "Doors and windows for Patparganj properties."
+    },
+    {
+        "name": "Anand Vihar",
+        "slug": "anand-vihar",
+        "city": "Delhi",
+        "region": "delhi",
+        "type": "delhi",
+        "focus": "upvc-doors",
+        "traits": [
+            "transit-adjacent residences",
+            "noise-aware rooms",
+            "balcony sliding doors"
+        ],
+        "apps": [
+            "Homes",
+            "Apartments",
+            "Hotels",
+            "Offices"
+        ],
+        "related_locations": [
+            "kaushambi",
+            "mayur-vihar",
+            "patparganj",
+            "preet-vihar",
+            "vaishali",
+            "east-delhi"
+        ],
+        "card": "uPVC doors and windows for Anand Vihar."
+    },
+    {
+        "name": "Preet Vihar",
+        "slug": "preet-vihar",
+        "city": "Delhi",
+        "region": "delhi",
+        "type": "delhi",
+        "focus": "mixed",
+        "traits": [
+            "established neighbourhood homes",
+            "street-facing fenestration",
+            "custom replacements"
+        ],
+        "apps": [
+            "Homes",
+            "Apartments",
+            "Offices"
+        ],
+        "related_locations": [
+            "anand-vihar",
+            "mayur-vihar",
+            "patparganj",
+            "shahdara",
+            "east-delhi",
+            "kaushambi"
+        ],
+        "card": "Custom fenestration for Preet Vihar homes."
+    }
+]

@@ -1,0 +1,50 @@
+# RAINISH INDIA — Apache rewrite rules (XAMPP / production)
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+
+  # IMPORTANT:
+  # Do NOT hardcode RewriteBase /rainish/ — that breaks CSS/links on live domain root.
+  # Leaving RewriteBase unset lets Apache resolve paths relative to this .htaccess folder,
+  # so both http://localhost/rainish/ and https://yourdomain.com/ work.
+
+  # Dynamic robots + sitemap aliases (technical SEO)
+  RewriteRule ^robots\.txt$ robots.php [L]
+  RewriteRule ^sitemap\.xml$ sitemap.php [L]
+
+  # Force trailing slash on location slugs
+  RewriteRule ^locations/([a-z0-9-]+)$ locations/$1/ [R=301,L]
+
+  # /locations/ → directory index
+  RewriteRule ^locations/?$ locations/index.php [L,QSA]
+
+  # /locations/{slug}/ → view.php
+  RewriteRule ^locations/([a-z0-9-]+)/?$ locations/view.php?slug=$1 [L,QSA]
+</IfModule>
+
+# Prevent directory listing
+Options -Indexes
+
+# Security / crawl-friendly headers
+<IfModule mod_headers.c>
+  Header set X-Content-Type-Options "nosniff"
+  Header set Referrer-Policy "strict-origin-when-cross-origin"
+  Header set X-Frame-Options "SAMEORIGIN"
+
+  <FilesMatch "\.(css|js|jpg|jpeg|png|svg|webp|woff2|mp4)$">
+    Header set Cache-Control "public, max-age=604800, immutable"
+  </FilesMatch>
+</IfModule>
+
+# Compress text assets when possible
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE text/html text/plain text/xml text/css application/javascript application/json application/xml image/svg+xml
+</IfModule>
+
+# Correct MIME types (some hosts miss these and CSS appears "broken")
+<IfModule mod_mime.c>
+  AddType text/css .css
+  AddType application/javascript .js
+  AddType image/svg+xml .svg
+  AddType image/webp .webp
+  AddType font/woff2 .woff2
+</IfModule>
